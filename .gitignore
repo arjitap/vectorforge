@@ -1,0 +1,41 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Packaging & build outputs
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing & linting caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# VectorForge large generated files & saved indexes
+# (scripts regenerate these; never commit big datasets to GitHub)
+data/
+indexes/
+*.npy
+*.npz
+*.bin
+
+# Environment variables & logs
+.env
+*.log
+
+# Editor & Windows OS files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
